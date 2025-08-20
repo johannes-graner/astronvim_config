@@ -14,3 +14,7 @@
 --     ["~/%.config/foo/.*"] = "fooscript",
 --   },
 -- }
+vim.api.nvim_create_autocmd(
+  { "BufNewFile", "BufRead" },
+  { pattern = "*/.ssh/config.d/*", command = "setfiletype sshconfig" }
+)
