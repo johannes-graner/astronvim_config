@@ -23,4 +23,4 @@ if not pcall(require, "lazy") then
   vim.cmd.quit()
 end
 
-require "lazy_setup"
+if not vim.g.vscode then require "lazy_setup" end
