@@ -1,4 +1,3 @@
-
 -- You can also add or configure plugins by creating files in this `plugins/` folder
 -- PLEASE REMOVE THE EXAMPLES YOU HAVE NO INTEREST IN BEFORE ENABLING THIS FILE
 -- Here are some examples:
@@ -32,6 +31,12 @@ return {
         },
       },
     },
+  },
+
+  {
+    "CopilotC-Nvim/CopilotChat.nvim",
+    version = false,
+    opts = { model = "auto" },
   },
 
   -- You can disable default plugins as follows:
