@@ -17,6 +17,11 @@ return {
       virtual_text = true,
       underline = true,
     },
+    filetypes = {
+      pattern = {
+        [".*/%.ssh/config%.d/.*"] = "sshconfig",
+      },
+    },
     options = {
       opt = { -- vim.opt.<key>
         relativenumber = true,
